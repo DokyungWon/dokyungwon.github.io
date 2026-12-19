@@ -411,5 +411,9 @@ const aro=new ResizeObserver(upd);aro.observe(box);
 Promise.all(A.map(a=>list(a.folder).catch(()=>[]))).then(all=>{A.forEach((a,k)=>box.appendChild(build(a,all[k])));upd()});
 }
 </script>
+<!-- Visitor statistics (GoatCounter): counts only on the live site, not on Live Server -->
+<script>
+if(location.hostname==='dokyungwon.github.io'){const g=document.createElement('script');g.async=true;g.src='https://gc.zgo.at/count.js';g.dataset.goatcounter='https://dokyungwon.goatcounter.com/count';document.head.appendChild(g)}
+</script>
 </body>
 </html>
