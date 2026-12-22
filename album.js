@@ -10,6 +10,7 @@
 window.PROFILE_PHOTO = "images/profile.jpg";
 
 // 1-2) 스크롤하면 프로필 사진이 이 사진으로 바뀌어요. 파일이 없으면 증명사진만 보여요.
+window.PROFILE_PHOTO_LAB = "images/profile-lab.jpg";
 window.PROFILE_PHOTO_FIELD = "images/profile-field.jpg";
 
 // 2) Album
